@@ -1,0 +1,7 @@
+---
+events:
+  - execution_id: bootstrap-20261213T194536630553Z
+    date: '2026-12-13T19:45:36Z'
+    source_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+    snapshot: snapshots/2026_12_13/bootstrap-20261213T194536630553Z/checkpoint.yaml
+    event: Initial local repository knowledge baseline

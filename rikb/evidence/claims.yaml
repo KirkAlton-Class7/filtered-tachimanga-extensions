@@ -1,0 +1,44 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Project README is tracked at README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:45:36Z'
+      valid_for_source_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+  - id: CLAIM-002
+    statement: Python source file is tracked at filter_nsfw_extensions.py.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:45:36Z'
+      valid_for_source_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+  - id: CLAIM-003
+    statement: The source revision contains 1865 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:45:36Z'
+      valid_for_source_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7

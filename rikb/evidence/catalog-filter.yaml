@@ -1,0 +1,45 @@
+---
+schema: catalog-filter-baseline.v1
+source_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+fork: KirkAlton-Class7/filtered-tachimanga-extensions
+base_branch: upstream-sync
+default_branch_at_review:
+  name: main
+  commit: 5f9769559ea64905e074af5ab6e0c0a1f95550ba
+  filter_path: .github/scripts/filter_nsfw_extensions.py
+source_blobs:
+  filter_nsfw_extensions.py: 922609bd2d533ae78293d49665c991e29f3e22df
+  index.json: 59416b3be2ccd7d4aae4803b958cb9ca162c0026
+  index.min.json: d3f07f4d975ac927e0ef5a3930c4cea5f165661f
+  index.html: c507bb8c4fa92d31a9f4dacb275b8fd46bc18442
+  repo.json: 9b63ec3477d4a3233fa5629b5065266ea87f5821
+  README.md: 7887165401bc9cccc2f1a81a257f38939c39b6c0
+filter:
+  inputs:
+    - index.json
+    - index.min.json
+  base_path: Directory containing filter_nsfw_extensions.py
+  decision: Keep entries except those whose nsfw attribute equals numeric 1. This relies
+    on supplied metadata.
+  on_match: For each marked entry, remove its referenced APK and any existing source-ID
+    PNG icons, then omit the entry when rewriting that index.
+  output: JSON indexes are processed and rewritten separately. index.html and repo.json
+    are outside the filter loop.
+snapshot_counts:
+  apk_blobs: 585
+  icon_blobs: 1273
+  index.json:
+    entries: 585
+    marked_nsfw_1: 0
+  index.min.json:
+    entries: 585
+    marked_nsfw_1: 0
+publication_review:
+  date: '2026-12-13'
+  scope: Current fork main and upstream-sync tips. Repository settings can change independently
+    of a commit.
+  github_actions_workflows: 0
+  repository_webhooks: 0
+  github_pages_site: No site returned by GitHub
+  exercise: Read-only snapshot review. Filtering, package downloads and distribution were
+    not exercised.

@@ -22,3 +22,7 @@ https://github.com/keiyoushi/extensions-source/issues/new/choose
 
 ### Others
 If you're not using any of the above fork then manually download and update extensions from [the listing page](https://keiyoushi.github.io/extensions/)
+
+## Personal catalog branch
+
+`kirk-alton` documents the filtering implementation from `upstream-sync`. The [filter](filter_nsfw_extensions.py) reads `index.json` and `index.min.json` and removes entries marked `nsfw: 1` along with their referenced package and source icons. The [catalog baseline](rikb/evidence/catalog-filter.yaml) records the source revision, branch paths, and observed counts. The installation links above point to the upstream catalog.

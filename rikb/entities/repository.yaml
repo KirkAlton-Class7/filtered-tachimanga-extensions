@@ -1,0 +1,21 @@
+---
+id: REPO-001
+type: repository
+name: filtered-tachimanga-extensions
+purpose: The first-pass source inventory establishes source collection.
+repository_type:
+  - source collection
+languages_by_file_extension:
+  Markdown: 1
+  Python: 1
+  HTML: 1
+source_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

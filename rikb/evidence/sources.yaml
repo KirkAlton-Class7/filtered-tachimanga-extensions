@@ -1,0 +1,21 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: 7887165401bc9cccc2f1a81a257f38939c39b6c0
+  - id: SRC-003
+    type: source
+    version_or_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+    related_evidence:
+      - EVID-003
+    repo_relative_path: filter_nsfw_extensions.py
+    git_blob: 922609bd2d533ae78293d49665c991e29f3e22df
