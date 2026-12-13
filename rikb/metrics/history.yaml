@@ -5,3 +5,8 @@ events:
     source_commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
     snapshot: snapshots/2026_12_13/bootstrap-20261213T194536630553Z/checkpoint.yaml
     event: Initial local repository knowledge baseline
+  - execution_id: branch-filter-comparison-20261213T194734610291Z
+    date: '2026-12-13T19:47:34Z'
+    source_commit: 836006e5e4ea827c5daab651719229ba2665480d
+    snapshot: snapshots/2026_12_13/branch-filter-comparison-20261213T194734610291Z/checkpoint.yaml
+    event: Pin both catalog branch filters and owning index revisions

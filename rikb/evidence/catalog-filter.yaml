@@ -43,3 +43,29 @@ publication_review:
   github_pages_site: No site returned by GitHub
   exercise: Read-only snapshot review. Filtering, package downloads and distribution were
     not exercised.
+branch_comparison:
+  comparison_date: '2026-12-13'
+  source_versions:
+    - branch: upstream-sync
+      commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
+      script_path: filter_nsfw_extensions.py
+      script_blob: 922609bd2d533ae78293d49665c991e29f3e22df
+      script_url: https://github.com/KirkAlton-Class7/filtered-tachimanga-extensions/blob/2970e2ce696fb7f149df71d82832eadf38c01dd7/filter_nsfw_extensions.py
+      catalog_root: The directory containing the filter script.
+      index_blobs:
+        index.json: 59416b3be2ccd7d4aae4803b958cb9ca162c0026
+        index.min.json: d3f07f4d975ac927e0ef5a3930c4cea5f165661f
+    - branch: main
+      commit: 5f9769559ea64905e074af5ab6e0c0a1f95550ba
+      script_path: .github/scripts/filter_nsfw_extensions.py
+      script_blob: 15de17d8c49687f84f89fc03876b007a630f2658
+      script_url: https://github.com/KirkAlton-Class7/filtered-tachimanga-extensions/blob/5f9769559ea64905e074af5ab6e0c0a1f95550ba/.github/scripts/filter_nsfw_extensions.py
+      catalog_root: Walks up from the script to locate the ancestor directory containing
+        index.json.
+      index_blobs:
+        index.json: 4089aaae5ce7cab28e7ca4d9cde94094796fa965
+        index.min.json: b99c6d27f421c79c9b9457072d1c6b6a93fb769e
+  branch_decision: Keep independent catalog and synchronization histories. The personal
+    branch starts at the upstream-sync snapshot and adds RIKB documentation. The main revision
+    owns a different script path, root discovery, and index blobs. Neither catalog refresh
+    nor publication is part of this branch.

@@ -25,4 +25,11 @@ If you're not using any of the above fork then manually download and update exte
 
 ## Personal catalog branch
 
-`kirk-alton` documents the filtering implementation from `upstream-sync`. The [filter](filter_nsfw_extensions.py) reads `index.json` and `index.min.json` and removes entries marked `nsfw: 1` along with their referenced package and source icons. The [catalog baseline](rikb/evidence/catalog-filter.yaml) records the source revision, branch paths, and observed counts. The installation links above point to the upstream catalog.
+`kirk-alton` starts from the `upstream-sync` catalog snapshot. Its filter rewrites `index.json` and `index.min.json`, omitting entries marked `nsfw: 1` and removing their referenced APKs and source icons.
+
+| Source branch | How the filter finds the catalog |
+| --- | --- |
+| [upstream-sync filter](https://github.com/KirkAlton-Class7/filtered-tachimanga-extensions/blob/2970e2ce696fb7f149df71d82832eadf38c01dd7/filter_nsfw_extensions.py) | Runs beside the indexes at the repository root. This is the implementation on `kirk-alton`. |
+| [main filter](https://github.com/KirkAlton-Class7/filtered-tachimanga-extensions/blob/5f9769559ea64905e074af5ab6e0c0a1f95550ba/.github/scripts/filter_nsfw_extensions.py) | Runs from `.github/scripts/` and searches parent directories for `index.json`. |
+
+The branches retain their separate index revisions so this documentation can evolve independently of catalog updates. The [catalog baseline](rikb/evidence/catalog-filter.yaml) pins both scripts and indexes. Installation links above point to the upstream catalog.

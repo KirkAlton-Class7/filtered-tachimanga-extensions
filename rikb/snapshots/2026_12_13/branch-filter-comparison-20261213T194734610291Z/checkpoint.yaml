@@ -1,0 +1,13 @@
+---
+execution_id: branch-filter-comparison-20261213T194734610291Z
+previous_execution_id: bootstrap-20261213T194536630553Z
+source_commit: 836006e5e4ea827c5daab651719229ba2665480d
+recorded_at: '2026-12-13T19:47:34Z'
+knowledge_artifacts:
+  - evidence/catalog-filter.yaml
+  - manifest.yaml
+  - index.yaml
+  - validation.yaml
+  - metrics/history.yaml
+evidence_sha256: 1b39aa8e5b24ee81120917e0b4179aaaba3919ca0e5e34ce4061545abb639df9
+validation: validation.yaml

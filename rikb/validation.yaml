@@ -1,7 +1,7 @@
 ---
 schema: rikb-validation.v1
 status: current
-execution_id: bootstrap-20261213T194536630553Z
+execution_id: branch-filter-comparison-20261213T194734610291Z
 latest_checks:
   - tool: tools/rikb_health_check.py
     exit_code: 0
@@ -17,6 +17,9 @@ latest_checks:
     result: passed
     managed_file_count: 106
     defined_ids: 18
+  - check: Two filter versions compared by authenticated Git blob; both index identities
+      recorded per revision.
+    result: passed
 unresolved_references: []
 scope: Static project knowledge and installed framework. Application and cloud workloads
   were not run.

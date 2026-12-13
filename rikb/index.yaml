@@ -490,4 +490,8 @@ artifacts:
     artifact_type: validation
     retrieval:
       default_retrieval: true
+  - path: snapshots/2026_12_13/branch-filter-comparison-20261213T194734610291Z/checkpoint.yaml
+    artifact_type: snapshot
+    retrieval:
+      default_retrieval: false
 unresolved_references: []

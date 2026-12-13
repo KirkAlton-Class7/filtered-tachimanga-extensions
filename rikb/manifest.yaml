@@ -9,12 +9,12 @@ repository:
   retrieval_policy: retrieval-policy.yaml
   path_policy: path-policy.yaml
 analysis:
-  execution_id: bootstrap-20261213T194536630553Z
-  execution_mode: bootstrap
-  analysis_date: '2026-12-13T19:45:36Z'
+  execution_id: branch-filter-comparison-20261213T194734610291Z
+  execution_mode: update
+  analysis_date: '2026-12-13T19:47:34Z'
   ontology_version: '1.0'
   agent: Codex
-  scope: Representative static analysis of committed sources and installed framework inventory
+  scope: Compare both pinned filter and index revisions and record branch responsibilities.
 statistics:
   entities: 3
   findings: 0
@@ -256,9 +256,15 @@ generated_artifacts:
     type: framework
   - path: validation.yaml
     type: validation
+  - path: snapshots/2026_12_13/branch-filter-comparison-20261213T194734610291Z/checkpoint.yaml
+    type: snapshot
 analysis_history:
   - execution_id: bootstrap-20261213T194536630553Z
     date: '2026-12-13T19:45:36Z'
     commit: 2970e2ce696fb7f149df71d82832eadf38c01dd7
     summary: Initial source and framework baseline
-last_updated: '2026-12-13T19:45:36Z'
+  - execution_id: branch-filter-comparison-20261213T194734610291Z
+    date: '2026-12-13T19:47:34Z'
+    commit: 836006e5e4ea827c5daab651719229ba2665480d
+    summary: Document both fork filter variants at their verified commits.
+last_updated: '2026-12-13T19:47:34Z'
